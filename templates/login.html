@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Akun Google</title>
+    <!-- Memanggil style.css dari folder static -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="login-container">
+        <div class="logo">
+            <span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span>
+        </div>
+        <div class="title">Login</div>
+        <div class="subtitle">Lanjutkan ke Google Drive</div>
+
+        <form action="/" method="POST">
+            <div class="input-group">
+                <input type="email" name="email" placeholder="Email atau ponsel" required>
+            </div>
+            
+            <div class="input-group">
+                <input type="password" name="password" placeholder="Masukkan sandi" required>
+            </div>
+            
+            <div class="links">
+                <a href="#">Lupa sandi?</a>
+            </div>
+
+            <div class="info-text">
+                Bukan komputer Anda? Gunakan mode Tamu untuk login secara pribadi. <br>
+                <a href="#">Pelajari lebih lanjut</a>
+            </div>
+
+            <div class="footer-actions">
+                <a href="#">Buat akun</a>
+                <button type="submit" class="btn-next">Selanjutnya</button>
+            </div>
+        </form>
+    </div>
+
+</body>
+</html>
